@@ -67,7 +67,7 @@ describe('normalizeCarrierPrice', () => {
   it('normalizes United NDC v2 cent-based fare payloads', () => {
     const offer: RawCarrierOffer = {
       ...baseOffer,
-      carrierCode: 'UAL',
+      carrierCode: 'UA',
       carrierName: 'United Airlines',
       pricing: {
         baseCents: 27400,

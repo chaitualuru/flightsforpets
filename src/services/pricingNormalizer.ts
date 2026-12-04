@@ -39,7 +39,7 @@ export function normalizeCarrierPrice(
 
   // United Airlines NDC v2 pricing payload returns values in cents
   if (
-    offer.carrierCode === 'UAL' &&
+    offer.carrierCode === 'UA' &&
     'totalCents' in pricing &&
     typeof pricing.totalCents === 'number'
   ) {
